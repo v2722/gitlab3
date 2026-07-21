@@ -1,0 +1,28 @@
+...
+
+Administrator@EC2AMAZ-64EBKCO MINGW64 /c/csf/csf_neueda_gitlab3/gitlab3 (main)
+$ git merge master --allow-unrelated-histories
+hint: Waiting for your editor to close the file... unix2dos: converting file C:/csf/csf_neueda_gitlab3/.git/MERGE_MSG to DOS format...
+dos2unix: converting file C:/csf/csf_neueda_gitlab3/.git/MERGE_MSG to Unix format...
+Merge made by the 'ort' strategy.
+ gitlab3/f1.txt | 3 +++
+ gitlab3/f2.txt | 3 +++
+ gitlab3/f3.txt | 4 ++++
+ 3 files changed, 10 insertions(+)
+ create mode 100644 gitlab3/f1.txt
+ create mode 100644 gitlab3/f2.txt
+ create mode 100644 gitlab3/f3.txt
+
+Administrator@EC2AMAZ-64EBKCO MINGW64 /c/csf/csf_neueda_gitlab3/gitlab3 (main)
+$ git push origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (2/2), 305 bytes | 305.00 KiB/s, done.
+Total 2 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/v2722/gitlab3.git
+   012fb93..1ac5013  main -> main
+
+Administrator@EC2AMAZ-64EBKCO MINGW64 /c/csf/csf_neueda_gitlab3/gitlab3 (main)
+$
